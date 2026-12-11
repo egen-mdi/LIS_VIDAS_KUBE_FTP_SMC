@@ -1,0 +1,1477 @@
+17 Nov 2026 18:18:55 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:18:55 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:18:55
+17 Nov 2026 18:18:56 INFO   (JMModel.java:274) - 96 file name(s) loaded from processed_files.txt
+17 Nov 2026 18:18:56 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:18:56 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:19:16 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:19:16 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:19:36 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:19:36 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:19:56 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 220 Service ready for new user
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> USER lis
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 331 User name okay, need password
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> PASS ******
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 230 User logged in, proceed
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> CWD /upload
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 250 Requested file action okay, completed
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> TYPE I
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:56 INFO   (JMModel.java:303) - Logged in to BCI Connect, data port 10100 (active mode)
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> NLST /upload
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Ascii mode
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:56 INFO   (JMModel.java:326) - NLST : 120 file(s) in /upload, 24 new
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_0.xml
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:56 INFO   (JMModel.java:400) - File: egen_261117_181952_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:19:56 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:19:56 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_1.xml
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:56 INFO   (JMModel.java:400) - File: egen_261117_181952_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:19:56 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:19:56 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:56 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:56
+17 Nov 2026 18:19:56 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_10.xml
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:56 INFO   (JMModel.java:400) - File: egen_261117_181952_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:19:56 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:19:56 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:56 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:56
+17 Nov 2026 18:19:56 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_11.xml
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:56 INFO   (JMModel.java:400) - File: egen_261117_181952_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:19:56 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:19:56 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:56 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:56
+17 Nov 2026 18:19:56 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_2.xml
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:56 INFO   (JMModel.java:400) - File: egen_261117_181952_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:19:56 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:19:56 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:56 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:56
+17 Nov 2026 18:19:56 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:56 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_3.xml
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:56 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:56 INFO   (JMModel.java:400) - File: egen_261117_181952_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:19:56 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:19:56 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:57 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:57
+17 Nov 2026 18:19:57 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:57 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:57 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_4.xml
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:57 INFO   (JMModel.java:400) - File: egen_261117_181952_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:19:57 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:19:57 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:57 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:57
+17 Nov 2026 18:19:57 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:57 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:57 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_5.xml
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:57 INFO   (JMModel.java:400) - File: egen_261117_181952_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:19:57 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:19:57 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:57 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:57
+17 Nov 2026 18:19:57 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:57 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:57 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_6.xml
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:57 INFO   (JMModel.java:400) - File: egen_261117_181952_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:19:57 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:19:57 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:57 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:57
+17 Nov 2026 18:19:57 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:57 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:57 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_7.xml
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:57 INFO   (JMModel.java:400) - File: egen_261117_181952_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:19:57 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:19:57 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:57 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:57
+17 Nov 2026 18:19:57 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:57 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:57 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_8.xml
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:57 INFO   (JMModel.java:400) - File: egen_261117_181952_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:19:57 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:19:57 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:57 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:57
+17 Nov 2026 18:19:57 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:57 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:57 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_9.xml
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:57 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:57 INFO   (JMModel.java:400) - File: egen_261117_181952_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:19:57 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:19:57 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:58 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:58
+17 Nov 2026 18:19:58 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:58 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:58 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_0.xml
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:58 INFO   (JMModel.java:400) - File: egen_261117_181953_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:19:58 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:19:58 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:58 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:58
+17 Nov 2026 18:19:58 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:58 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:58 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_1.xml
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:58 INFO   (JMModel.java:400) - File: egen_261117_181953_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:19:58 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:19:58 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:58 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:58
+17 Nov 2026 18:19:58 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:58 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:58 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_10.xml
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:58 INFO   (JMModel.java:400) - File: egen_261117_181953_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:19:58 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:19:58 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:58 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:58
+17 Nov 2026 18:19:58 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:58 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:58 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_11.xml
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:58 INFO   (JMModel.java:400) - File: egen_261117_181953_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:19:58 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:19:58 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:58 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:58
+17 Nov 2026 18:19:58 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:58 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:58 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_2.xml
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:58 INFO   (JMModel.java:400) - File: egen_261117_181953_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:19:58 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:19:58 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:58 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:58
+17 Nov 2026 18:19:58 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:58 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:58 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_3.xml
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:58 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:58 INFO   (JMModel.java:400) - File: egen_261117_181953_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:19:58 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:19:58 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:59
+17 Nov 2026 18:19:59 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:59 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:59 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_4.xml
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:59 INFO   (JMModel.java:400) - File: egen_261117_181953_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:19:59 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:19:59 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:59
+17 Nov 2026 18:19:59 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:59 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:59 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_5.xml
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:59 INFO   (JMModel.java:400) - File: egen_261117_181953_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:19:59 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:19:59 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:59
+17 Nov 2026 18:19:59 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:59 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:59 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_6.xml
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:59 INFO   (JMModel.java:400) - File: egen_261117_181953_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:19:59 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:19:59 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:59
+17 Nov 2026 18:19:59 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:59 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:59 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_7.xml
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:59 INFO   (JMModel.java:400) - File: egen_261117_181953_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:19:59 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:19:59 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:59
+17 Nov 2026 18:19:59 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:59 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:59 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_8.xml
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:59 INFO   (JMModel.java:400) - File: egen_261117_181953_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:19:59 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:19:59 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:19:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:19:59
+17 Nov 2026 18:19:59 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:19:59 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:19:59 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_9.xml
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:19:59 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:19:59 INFO   (JMModel.java:400) - File: egen_261117_181953_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:19:59 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:19:59 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:00 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:00
+17 Nov 2026 18:20:00 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> NLST /upload
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Ascii mode
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:20 INFO   (JMModel.java:326) - NLST : 120 file(s) in /upload, 24 new
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_0.xml
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:20 INFO   (JMModel.java:400) - File: egen_261117_181952_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:20:20 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:20:20 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:20 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:20
+17 Nov 2026 18:20:20 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_1.xml
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:20 INFO   (JMModel.java:400) - File: egen_261117_181952_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:20:20 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:20:20 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:20 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:20
+17 Nov 2026 18:20:20 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_10.xml
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:20 INFO   (JMModel.java:400) - File: egen_261117_181952_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:20:20 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:20:20 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:20 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:20
+17 Nov 2026 18:20:20 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_11.xml
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:20 INFO   (JMModel.java:400) - File: egen_261117_181952_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:20:20 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:20:20 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:20 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:20
+17 Nov 2026 18:20:20 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_2.xml
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:20 INFO   (JMModel.java:400) - File: egen_261117_181952_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:20:20 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:20:20 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:20 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:20
+17 Nov 2026 18:20:20 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:20 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_3.xml
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:20 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:20 INFO   (JMModel.java:400) - File: egen_261117_181952_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:20:20 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:20:20 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:21 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:21
+17 Nov 2026 18:20:21 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:21 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:21 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_4.xml
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:21 INFO   (JMModel.java:400) - File: egen_261117_181952_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:20:21 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:20:21 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:21 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:21
+17 Nov 2026 18:20:21 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:21 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:21 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_5.xml
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:21 INFO   (JMModel.java:400) - File: egen_261117_181952_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:20:21 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:20:21 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:21 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:21
+17 Nov 2026 18:20:21 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:21 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:21 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_6.xml
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:21 INFO   (JMModel.java:400) - File: egen_261117_181952_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:20:21 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:20:21 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:21 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:21
+17 Nov 2026 18:20:21 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:21 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:21 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_7.xml
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:21 INFO   (JMModel.java:400) - File: egen_261117_181952_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:20:21 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:20:21 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:21 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:21
+17 Nov 2026 18:20:21 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:21 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:21 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_8.xml
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:21 INFO   (JMModel.java:400) - File: egen_261117_181952_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:20:21 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:20:21 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:21 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:21
+17 Nov 2026 18:20:21 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:21 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:21 INFO   (JMModel.java:511) - -> RETR egen_261117_181952_9.xml
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:21 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:21 INFO   (JMModel.java:400) - File: egen_261117_181952_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:20:21 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:20:21 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:22 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:22
+17 Nov 2026 18:20:22 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:22 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:22 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_0.xml
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:22 INFO   (JMModel.java:400) - File: egen_261117_181953_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:20:22 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:20:22 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:22 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:22
+17 Nov 2026 18:20:22 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:22 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:22 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_1.xml
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:22 INFO   (JMModel.java:400) - File: egen_261117_181953_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:20:22 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:20:22 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:22 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:22
+17 Nov 2026 18:20:22 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:22 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:22 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_10.xml
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:22 INFO   (JMModel.java:400) - File: egen_261117_181953_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:20:22 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:20:22 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:22 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:22
+17 Nov 2026 18:20:22 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:22 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:22 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_11.xml
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:22 INFO   (JMModel.java:400) - File: egen_261117_181953_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:20:22 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:20:22 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:22 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:22
+17 Nov 2026 18:20:22 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:22 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:22 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_2.xml
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:22 INFO   (JMModel.java:400) - File: egen_261117_181953_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:20:22 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:20:22 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:22 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:22
+17 Nov 2026 18:20:22 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:22 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:22 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_3.xml
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:22 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:22 INFO   (JMModel.java:400) - File: egen_261117_181953_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:20:22 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:20:22 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:23 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:23
+17 Nov 2026 18:20:23 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:23 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:23 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_4.xml
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:23 INFO   (JMModel.java:400) - File: egen_261117_181953_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:20:23 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:20:23 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:23 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:23
+17 Nov 2026 18:20:23 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:23 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:23 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_5.xml
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:23 INFO   (JMModel.java:400) - File: egen_261117_181953_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:20:23 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:20:23 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:23 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:23
+17 Nov 2026 18:20:23 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:23 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:23 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_6.xml
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:23 INFO   (JMModel.java:400) - File: egen_261117_181953_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:20:23 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:20:23 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:23 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:23
+17 Nov 2026 18:20:23 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:23 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:23 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_7.xml
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:23 INFO   (JMModel.java:400) - File: egen_261117_181953_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:20:23 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:20:23 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:23 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:23
+17 Nov 2026 18:20:23 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:23 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:23 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_8.xml
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:23 INFO   (JMModel.java:400) - File: egen_261117_181953_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:20:23 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:20:23 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:23 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:23
+17 Nov 2026 18:20:23 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:23 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 200 Command okay
+17 Nov 2026 18:20:23 INFO   (JMModel.java:511) - -> RETR egen_261117_181953_9.xml
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:20:23 INFO   (JMModel.java:521) - <- 226 Transfer complete
+17 Nov 2026 18:20:23 INFO   (JMModel.java:400) - File: egen_261117_181953_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:20:23 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:20:23 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:20:24 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:20:24
+17 Nov 2026 18:20:24 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:20:44 INFO   (JMModel.java:511) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:20:44 ERROR  (JMModel.java:147) - Exception :java.net.SocketException: Connection reset by peer
+17 Nov 2026 18:21:04 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:21:04 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:21:24 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:21:24 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:21:44 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:21:44 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:22:04 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:22:04 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:22:24 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:22:24 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:22:44 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:22:44 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:23:04 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:23:04 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:23:24 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:23:24 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:23:44 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:23:44 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:24:04 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:24:04 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:24:24 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:24:24 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:24:44 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:24:44 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:25:04 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:25:04 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:25:24 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:25:24 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:25:44 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:25:44 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:26:04 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:26:04 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:26:24 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:26:24 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:26:44 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:26:44 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:27:04 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:27:04 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:27:24 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:27:24 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:27:44 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:27:44 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:28:04 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:28:04 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:28:09 INFO   (JMModel.java:254) - Disconnect requested by user, finishing current work
+17 Nov 2026 18:28:09 INFO   (JMModel.java:496) - FTP session closed
+17 Nov 2026 18:28:09 INFO   (JModem.java:872) - Broker disconnected
+17 Nov 2026 18:28:09 INFO   (JModem.java:874) - Application closed by user
+17 Nov 2026 18:29:08 INFO   (JMModel.java:273) - 96 file name(s) loaded from processed_files.txt
+17 Nov 2026 18:29:08 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:29:08 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:29:28 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:29:28 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:29:48 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:29:48 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:30:08 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:30:08 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:30:28 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:30:28 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:30:48 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:30:48 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:31:08 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:31:08 INFO   (JMModel.java:520) - <- 220 Service ready for new user
+17 Nov 2026 18:31:08 INFO   (JMModel.java:510) - -> USER lis
+17 Nov 2026 18:31:08 INFO   (JMModel.java:520) - <- 331 User name okay, need password
+17 Nov 2026 18:31:08 INFO   (JMModel.java:510) - -> PASS ******
+17 Nov 2026 18:31:08 INFO   (JMModel.java:520) - <- 230 User logged in, proceed
+17 Nov 2026 18:31:08 INFO   (JMModel.java:510) - -> CWD /upload
+17 Nov 2026 18:31:08 INFO   (JMModel.java:520) - <- 250 Requested file action okay, completed
+17 Nov 2026 18:31:08 INFO   (JMModel.java:510) - -> TYPE I
+17 Nov 2026 18:31:08 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:08 INFO   (JMModel.java:302) - Logged in to BCI Connect, data port 10100 (active mode)
+17 Nov 2026 18:31:08 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:08 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:08 INFO   (JMModel.java:510) - -> NLST /upload
+17 Nov 2026 18:31:08 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Ascii mode
+17 Nov 2026 18:31:08 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:08 INFO   (JMModel.java:325) - NLST : 132 file(s) in /upload, 36 new
+17 Nov 2026 18:31:08 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:08 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:08 INFO   (JMModel.java:510) - -> RETR egen_261117_181952_0.xml
+17 Nov 2026 18:31:08 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:08 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:09 INFO   (JMModel.java:398) - File: egen_261117_181952_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:31:09 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:31:09 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:09 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:09 INFO   (JMModel.java:510) - -> RETR egen_261117_181952_1.xml
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:09 INFO   (JMModel.java:398) - File: egen_261117_181952_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:31:09 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:31:09 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:09 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:09
+17 Nov 2026 18:31:09 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:09 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:09 INFO   (JMModel.java:510) - -> RETR egen_261117_181952_10.xml
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:09 INFO   (JMModel.java:398) - File: egen_261117_181952_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:31:09 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:31:09 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:09 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:09
+17 Nov 2026 18:31:09 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:09 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:09 INFO   (JMModel.java:510) - -> RETR egen_261117_181952_11.xml
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:09 INFO   (JMModel.java:398) - File: egen_261117_181952_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:31:09 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:31:09 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:09 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:09
+17 Nov 2026 18:31:09 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:09 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:09 INFO   (JMModel.java:510) - -> RETR egen_261117_181952_2.xml
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:09 INFO   (JMModel.java:398) - File: egen_261117_181952_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:31:09 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:31:09 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:09 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:09
+17 Nov 2026 18:31:09 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:09 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:09 INFO   (JMModel.java:510) - -> RETR egen_261117_181952_3.xml
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:09 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:09 INFO   (JMModel.java:398) - File: egen_261117_181952_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:31:09 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:31:09 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:10 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:10
+17 Nov 2026 18:31:10 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:10 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:10 INFO   (JMModel.java:510) - -> RETR egen_261117_181952_4.xml
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:10 INFO   (JMModel.java:398) - File: egen_261117_181952_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:31:10 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:31:10 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:10 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:10
+17 Nov 2026 18:31:10 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:10 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:10 INFO   (JMModel.java:510) - -> RETR egen_261117_181952_5.xml
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:10 INFO   (JMModel.java:398) - File: egen_261117_181952_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:31:10 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:31:10 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:10 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:10
+17 Nov 2026 18:31:10 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:10 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:10 INFO   (JMModel.java:510) - -> RETR egen_261117_181952_6.xml
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:10 INFO   (JMModel.java:398) - File: egen_261117_181952_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:31:10 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:31:10 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:10 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:10
+17 Nov 2026 18:31:10 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:10 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:10 INFO   (JMModel.java:510) - -> RETR egen_261117_181952_7.xml
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:10 INFO   (JMModel.java:398) - File: egen_261117_181952_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:31:10 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:31:10 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:10 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:10
+17 Nov 2026 18:31:10 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:10 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:10 INFO   (JMModel.java:510) - -> RETR egen_261117_181952_8.xml
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:10 INFO   (JMModel.java:398) - File: egen_261117_181952_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:31:10 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:31:10 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:10 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:10
+17 Nov 2026 18:31:10 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:10 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:10 INFO   (JMModel.java:510) - -> RETR egen_261117_181952_9.xml
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:10 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:10 INFO   (JMModel.java:398) - File: egen_261117_181952_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:31:10 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:31:10 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:11 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:11
+17 Nov 2026 18:31:11 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:11 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:11 INFO   (JMModel.java:510) - -> RETR egen_261117_181953_0.xml
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:11 INFO   (JMModel.java:398) - File: egen_261117_181953_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:31:11 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:31:11 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:11 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:11
+17 Nov 2026 18:31:11 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:11 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:11 INFO   (JMModel.java:510) - -> RETR egen_261117_181953_1.xml
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:11 INFO   (JMModel.java:398) - File: egen_261117_181953_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:31:11 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:31:11 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:11 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:11
+17 Nov 2026 18:31:11 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:11 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:11 INFO   (JMModel.java:510) - -> RETR egen_261117_181953_10.xml
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:11 INFO   (JMModel.java:398) - File: egen_261117_181953_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:31:11 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:31:11 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:11 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:11
+17 Nov 2026 18:31:11 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:11 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:11 INFO   (JMModel.java:510) - -> RETR egen_261117_181953_11.xml
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:11 INFO   (JMModel.java:398) - File: egen_261117_181953_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:31:11 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:31:11 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:11 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:11
+17 Nov 2026 18:31:11 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:11 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:11 INFO   (JMModel.java:510) - -> RETR egen_261117_181953_2.xml
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:11 INFO   (JMModel.java:398) - File: egen_261117_181953_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:31:11 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:31:11 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:11 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:11
+17 Nov 2026 18:31:11 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:11 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:11 INFO   (JMModel.java:510) - -> RETR egen_261117_181953_3.xml
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:11 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:12 INFO   (JMModel.java:398) - File: egen_261117_181953_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:31:12 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:31:12 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:12 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:12
+17 Nov 2026 18:31:12 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:12 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:12 INFO   (JMModel.java:510) - -> RETR egen_261117_181953_4.xml
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:12 INFO   (JMModel.java:398) - File: egen_261117_181953_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:31:12 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:31:12 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:12 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:12
+17 Nov 2026 18:31:12 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:12 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:12 INFO   (JMModel.java:510) - -> RETR egen_261117_181953_5.xml
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:12 INFO   (JMModel.java:398) - File: egen_261117_181953_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:31:12 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:31:12 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:12 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:12
+17 Nov 2026 18:31:12 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:12 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:12 INFO   (JMModel.java:510) - -> RETR egen_261117_181953_6.xml
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:12 INFO   (JMModel.java:398) - File: egen_261117_181953_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:31:12 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:31:12 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:12 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:12
+17 Nov 2026 18:31:12 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:12 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:12 INFO   (JMModel.java:510) - -> RETR egen_261117_181953_7.xml
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:12 INFO   (JMModel.java:398) - File: egen_261117_181953_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:31:12 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:31:12 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:12 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:12
+17 Nov 2026 18:31:12 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:12 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:12 INFO   (JMModel.java:510) - -> RETR egen_261117_181953_8.xml
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:12 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:12 INFO   (JMModel.java:398) - File: egen_261117_181953_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:31:12 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:31:12 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:13 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:13
+17 Nov 2026 18:31:13 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:13 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:13 INFO   (JMModel.java:510) - -> RETR egen_261117_181953_9.xml
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:13 INFO   (JMModel.java:398) - File: egen_261117_181953_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:31:13 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:31:13 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:13 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:13
+17 Nov 2026 18:31:13 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:13 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:13 INFO   (JMModel.java:510) - -> RETR egen_261117_183101_0.xml
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:13 INFO   (JMModel.java:398) - File: egen_261117_183101_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:31:13 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:31:13 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:13 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:13
+17 Nov 2026 18:31:13 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:13 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:13 INFO   (JMModel.java:510) - -> RETR egen_261117_183101_1.xml
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:13 INFO   (JMModel.java:398) - File: egen_261117_183101_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:31:13 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:31:13 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:13 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:13
+17 Nov 2026 18:31:13 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:13 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:13 INFO   (JMModel.java:510) - -> RETR egen_261117_183101_10.xml
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:13 INFO   (JMModel.java:398) - File: egen_261117_183101_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:31:13 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:31:13 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:13 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:13
+17 Nov 2026 18:31:13 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:13 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:13 INFO   (JMModel.java:510) - -> RETR egen_261117_183101_11.xml
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:13 INFO   (JMModel.java:398) - File: egen_261117_183101_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:31:13 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:31:13 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:13 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:13
+17 Nov 2026 18:31:13 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:13 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:13 INFO   (JMModel.java:510) - -> RETR egen_261117_183101_2.xml
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:13 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:13 INFO   (JMModel.java:398) - File: egen_261117_183101_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:31:13 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:31:13 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:14 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:14
+17 Nov 2026 18:31:14 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> RETR egen_261117_183101_3.xml
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:14 INFO   (JMModel.java:398) - File: egen_261117_183101_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:31:14 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:31:14 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:14 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:14
+17 Nov 2026 18:31:14 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> RETR egen_261117_183101_4.xml
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:14 INFO   (JMModel.java:398) - File: egen_261117_183101_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:31:14 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:31:14 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:14 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:14
+17 Nov 2026 18:31:14 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> RETR egen_261117_183101_5.xml
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:14 INFO   (JMModel.java:398) - File: egen_261117_183101_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:31:14 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:31:14 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:14 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:14
+17 Nov 2026 18:31:14 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> RETR egen_261117_183101_6.xml
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:14 INFO   (JMModel.java:398) - File: egen_261117_183101_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:31:14 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:31:14 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:14 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:14
+17 Nov 2026 18:31:14 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> RETR egen_261117_183101_7.xml
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:14 INFO   (JMModel.java:398) - File: egen_261117_183101_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:31:14 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:31:14 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:14 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:14
+17 Nov 2026 18:31:14 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> RETR egen_261117_183101_8.xml
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:14 INFO   (JMModel.java:398) - File: egen_261117_183101_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:31:14 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:31:14 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:14 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:14
+17 Nov 2026 18:31:14 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 200 Command okay
+17 Nov 2026 18:31:14 INFO   (JMModel.java:510) - -> RETR egen_261117_183101_9.xml
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:31:14 INFO   (JMModel.java:520) - <- 226 Transfer complete
+17 Nov 2026 18:31:14 INFO   (JMModel.java:398) - File: egen_261117_183101_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:31:14 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:31:14 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:31:15 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:31:15
+17 Nov 2026 18:31:15 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:31:27 INFO   (JMModel.java:253) - Disconnect requested by user, finishing current work
+17 Nov 2026 18:31:27 INFO   (JMModel.java:510) - -> QUIT
+17 Nov 2026 18:31:27 INFO   (JMModel.java:485) - QUIT not answered : Connection reset by peer
+17 Nov 2026 18:31:27 INFO   (JMModel.java:495) - FTP session closed
+17 Nov 2026 18:31:27 INFO   (JModem.java:872) - Broker disconnected
+17 Nov 2026 18:31:27 INFO   (JModem.java:874) - Application closed by user
+17 Nov 2026 18:38:17 INFO   (JModem.java:937) - Application closed by user
+17 Nov 2026 18:39:14 INFO   (JMModel.java:273) - 96 file name(s) loaded from processed_files.txt
+17 Nov 2026 18:39:14 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:39:14 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:39:24 INFO   (JMModel.java:253) - Disconnect requested by user, finishing current work
+17 Nov 2026 18:39:24 INFO   (JMModel.java:514) - FTP session closed
+17 Nov 2026 18:39:24 INFO   (JModem.java:872) - Broker disconnected
+17 Nov 2026 18:39:24 INFO   (JModem.java:874) - Application closed by user
+17 Nov 2026 18:41:26 INFO   (JMModel.java:274) - 96 file name(s) loaded from processed_files.txt
+17 Nov 2026 18:41:26 INFO   (JMModel.java:141) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:41:26 ERROR  (JMModel.java:148) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:41:30 INFO   (JMModel.java:254) - Disconnect requested by user, finishing current work
+17 Nov 2026 18:41:30 INFO   (JMModel.java:543) - FTP session closed
+17 Nov 2026 18:41:30 INFO   (JModem.java:872) - Broker disconnected
+17 Nov 2026 18:41:30 INFO   (JModem.java:874) - Application closed by user
+17 Nov 2026 18:43:17 INFO   (JMModel.java:274) - 96 file name(s) loaded from processed_files.txt
+17 Nov 2026 18:43:17 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:43:17 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:43:37 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:43:37 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:43:57 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:43:57 INFO   (JMModel.java:566) - <- 220 Service ready for new user
+17 Nov 2026 18:43:57 INFO   (JMModel.java:556) - -> USER lis
+17 Nov 2026 18:43:57 INFO   (JMModel.java:566) - <- 331 User name okay, need password
+17 Nov 2026 18:43:57 INFO   (JMModel.java:556) - -> PASS ******
+17 Nov 2026 18:43:57 INFO   (JMModel.java:566) - <- 230 User logged in, proceed
+17 Nov 2026 18:43:57 INFO   (JMModel.java:556) - -> CWD /upload
+17 Nov 2026 18:43:57 INFO   (JMModel.java:566) - <- 250 Requested file action okay, completed
+17 Nov 2026 18:43:57 INFO   (JMModel.java:556) - -> TYPE I
+17 Nov 2026 18:43:57 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:57 INFO   (JMModel.java:322) - Logged in to BCI Connect, data port 10100 (active mode)
+17 Nov 2026 18:43:57 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:57 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:57 INFO   (JMModel.java:556) - -> NLST /upload
+17 Nov 2026 18:43:57 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Ascii mode
+17 Nov 2026 18:43:57 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:57 INFO   (JMModel.java:345) - NLST : 144 file(s) in /upload, 48 new
+17 Nov 2026 18:43:57 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:57 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:57 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_0.xml
+17 Nov 2026 18:43:57 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:43:57 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:57 INFO   (JMModel.java:418) - File: egen_261117_181952_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:43:57 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:43:58 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:43:58 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:58 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_1.xml
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:58 INFO   (JMModel.java:418) - File: egen_261117_181952_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:43:58 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:43:58 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:43:58 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:43:58
+17 Nov 2026 18:43:58 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:43:58 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:58 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_10.xml
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:58 INFO   (JMModel.java:418) - File: egen_261117_181952_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:43:58 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:43:58 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:43:58 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:43:58
+17 Nov 2026 18:43:58 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:43:58 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:58 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_11.xml
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:58 INFO   (JMModel.java:418) - File: egen_261117_181952_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:43:58 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:43:58 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:43:58 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:43:58
+17 Nov 2026 18:43:58 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:43:58 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:58 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_2.xml
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:58 INFO   (JMModel.java:418) - File: egen_261117_181952_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:43:58 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:43:58 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:43:58 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:43:58
+17 Nov 2026 18:43:58 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:43:58 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:58 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_3.xml
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:43:58 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:58 INFO   (JMModel.java:418) - File: egen_261117_181952_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:43:58 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:43:58 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:43:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:43:59
+17 Nov 2026 18:43:59 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:43:59 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:59 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_4.xml
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:59 INFO   (JMModel.java:418) - File: egen_261117_181952_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:43:59 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:43:59 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:43:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:43:59
+17 Nov 2026 18:43:59 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:43:59 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:59 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_5.xml
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:59 INFO   (JMModel.java:418) - File: egen_261117_181952_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:43:59 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:43:59 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:43:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:43:59
+17 Nov 2026 18:43:59 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:43:59 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:59 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_6.xml
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:59 INFO   (JMModel.java:418) - File: egen_261117_181952_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:43:59 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:43:59 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:43:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:43:59
+17 Nov 2026 18:43:59 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:43:59 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:59 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_7.xml
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:59 INFO   (JMModel.java:418) - File: egen_261117_181952_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:43:59 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:43:59 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:43:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:43:59
+17 Nov 2026 18:43:59 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:43:59 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:59 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_8.xml
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:59 INFO   (JMModel.java:418) - File: egen_261117_181952_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:43:59 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:43:59 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:43:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:43:59
+17 Nov 2026 18:43:59 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:43:59 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:43:59 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_9.xml
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:43:59 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:43:59 INFO   (JMModel.java:418) - File: egen_261117_181952_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:43:59 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+17 Nov 2026 18:43:59 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:00 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:00
+17 Nov 2026 18:44:00 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:00 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:00 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_0.xml
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:00 INFO   (JMModel.java:418) - File: egen_261117_181953_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:44:00 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:44:00 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:00 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:00
+17 Nov 2026 18:44:00 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:00 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:00 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_1.xml
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:00 INFO   (JMModel.java:418) - File: egen_261117_181953_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:44:00 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:44:00 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:00 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:00
+17 Nov 2026 18:44:00 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:00 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:00 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_10.xml
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:00 INFO   (JMModel.java:418) - File: egen_261117_181953_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:44:00 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:44:00 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:00 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:00
+17 Nov 2026 18:44:00 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:00 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:00 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_11.xml
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:00 INFO   (JMModel.java:418) - File: egen_261117_181953_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:44:00 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:44:00 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:00 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:00
+17 Nov 2026 18:44:00 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:00 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:00 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_2.xml
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:00 INFO   (JMModel.java:418) - File: egen_261117_181953_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:44:00 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:44:00 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:00 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:00
+17 Nov 2026 18:44:00 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:00 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:00 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_3.xml
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:00 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:00 INFO   (JMModel.java:418) - File: egen_261117_181953_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:44:00 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:44:00 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:01 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:01
+17 Nov 2026 18:44:01 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_4.xml
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:01 INFO   (JMModel.java:418) - File: egen_261117_181953_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:44:01 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:44:01 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:01 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:01
+17 Nov 2026 18:44:01 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_5.xml
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:01 INFO   (JMModel.java:418) - File: egen_261117_181953_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:44:01 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:44:01 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:01 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:01
+17 Nov 2026 18:44:01 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_6.xml
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:01 INFO   (JMModel.java:418) - File: egen_261117_181953_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:44:01 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:44:01 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:01 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:01
+17 Nov 2026 18:44:01 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_7.xml
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:01 INFO   (JMModel.java:418) - File: egen_261117_181953_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:44:01 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:44:01 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:01 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:01
+17 Nov 2026 18:44:01 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_8.xml
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:01 INFO   (JMModel.java:418) - File: egen_261117_181953_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:44:01 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:44:01 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:01 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:01
+17 Nov 2026 18:44:01 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_9.xml
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:01 INFO   (JMModel.java:418) - File: egen_261117_181953_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:44:01 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+17 Nov 2026 18:44:01 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:01 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:01
+17 Nov 2026 18:44:01 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:01 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_0.xml
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:01 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:02 INFO   (JMModel.java:418) - File: egen_261117_183101_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:44:02 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:44:02 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:02 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:02
+17 Nov 2026 18:44:02 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:02 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:02 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_1.xml
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:02 INFO   (JMModel.java:418) - File: egen_261117_183101_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:44:02 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:44:02 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:02 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:02
+17 Nov 2026 18:44:02 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:02 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:02 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_10.xml
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:02 INFO   (JMModel.java:418) - File: egen_261117_183101_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:44:02 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:44:02 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:02 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:02
+17 Nov 2026 18:44:02 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:02 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:02 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_11.xml
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:02 INFO   (JMModel.java:418) - File: egen_261117_183101_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:44:02 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:44:02 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:02 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:02
+17 Nov 2026 18:44:02 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:02 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:02 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_2.xml
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:02 INFO   (JMModel.java:418) - File: egen_261117_183101_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:44:02 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:44:02 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:02 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:02
+17 Nov 2026 18:44:02 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:02 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:02 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_3.xml
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:02 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:02 INFO   (JMModel.java:418) - File: egen_261117_183101_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:44:02 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:44:02 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:02 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:02
+17 Nov 2026 18:44:03 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:03 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:03 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_4.xml
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:03 INFO   (JMModel.java:418) - File: egen_261117_183101_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:44:03 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:44:03 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:03 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:03
+17 Nov 2026 18:44:03 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:03 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:03 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_5.xml
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:03 INFO   (JMModel.java:418) - File: egen_261117_183101_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:44:03 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:44:03 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:03 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:03
+17 Nov 2026 18:44:03 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:03 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:03 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_6.xml
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:03 INFO   (JMModel.java:418) - File: egen_261117_183101_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:44:03 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:44:03 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:03 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:03
+17 Nov 2026 18:44:03 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:03 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:03 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_7.xml
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:03 INFO   (JMModel.java:418) - File: egen_261117_183101_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:44:03 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:44:03 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:03 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:03
+17 Nov 2026 18:44:03 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:03 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:03 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_8.xml
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:03 INFO   (JMModel.java:418) - File: egen_261117_183101_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:44:03 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:44:03 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:03 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:03
+17 Nov 2026 18:44:03 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:03 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:03 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_9.xml
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:03 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:03 INFO   (JMModel.java:418) - File: egen_261117_183101_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:44:03 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+17 Nov 2026 18:44:03 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:04 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:04
+17 Nov 2026 18:44:04 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:04 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:04 INFO   (JMModel.java:556) - -> RETR egen_261117_184336_0.xml
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:04 INFO   (JMModel.java:418) - File: egen_261117_184336_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:44:04 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:43:36"}
+17 Nov 2026 18:44:04 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:04 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:04
+17 Nov 2026 18:44:04 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:04 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:04 INFO   (JMModel.java:556) - -> RETR egen_261117_184336_1.xml
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:04 INFO   (JMModel.java:418) - File: egen_261117_184336_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:44:04 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:43:36"}
+17 Nov 2026 18:44:04 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:04 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:04
+17 Nov 2026 18:44:04 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:04 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:04 INFO   (JMModel.java:556) - -> RETR egen_261117_184336_2.xml
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:04 INFO   (JMModel.java:418) - File: egen_261117_184336_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:44:04 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:43:36"}
+17 Nov 2026 18:44:04 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:04 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:04
+17 Nov 2026 18:44:04 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:04 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:04 INFO   (JMModel.java:556) - -> RETR egen_261117_184336_3.xml
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:04 INFO   (JMModel.java:418) - File: egen_261117_184336_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:44:04 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:43:36"}
+17 Nov 2026 18:44:04 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:04 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:04
+17 Nov 2026 18:44:04 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:04 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:04 INFO   (JMModel.java:556) - -> RETR egen_261117_184336_4.xml
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:04 INFO   (JMModel.java:418) - File: egen_261117_184336_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:44:04 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:43:36"}
+17 Nov 2026 18:44:04 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:04 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:04
+17 Nov 2026 18:44:04 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:04 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:04 INFO   (JMModel.java:556) - -> RETR egen_261117_184336_5.xml
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:04 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:04 INFO   (JMModel.java:418) - File: egen_261117_184336_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:44:04 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:43:36"}
+17 Nov 2026 18:44:04 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:05 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:05
+17 Nov 2026 18:44:05 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:05 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:05 INFO   (JMModel.java:556) - -> RETR egen_261117_184337_0.xml
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:05 INFO   (JMModel.java:418) - File: egen_261117_184337_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+17 Nov 2026 18:44:05 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:43:37"}
+17 Nov 2026 18:44:05 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:05 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:05
+17 Nov 2026 18:44:05 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:05 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:05 INFO   (JMModel.java:556) - -> RETR egen_261117_184337_1.xml
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:05 INFO   (JMModel.java:418) - File: egen_261117_184337_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+17 Nov 2026 18:44:05 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:43:37"}
+17 Nov 2026 18:44:05 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:05 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:05
+17 Nov 2026 18:44:05 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:05 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:05 INFO   (JMModel.java:556) - -> RETR egen_261117_184337_2.xml
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:05 INFO   (JMModel.java:418) - File: egen_261117_184337_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+17 Nov 2026 18:44:05 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:43:37"}
+17 Nov 2026 18:44:05 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:05 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:05
+17 Nov 2026 18:44:05 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:05 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:05 INFO   (JMModel.java:556) - -> RETR egen_261117_184337_3.xml
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:05 INFO   (JMModel.java:418) - File: egen_261117_184337_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+17 Nov 2026 18:44:05 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:43:37"}
+17 Nov 2026 18:44:05 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:05 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:05
+17 Nov 2026 18:44:05 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:05 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:05 INFO   (JMModel.java:556) - -> RETR egen_261117_184337_4.xml
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:05 INFO   (JMModel.java:418) - File: egen_261117_184337_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+17 Nov 2026 18:44:05 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:43:37"}
+17 Nov 2026 18:44:05 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:05 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:05
+17 Nov 2026 18:44:05 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:05 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 200 Command okay
+17 Nov 2026 18:44:05 INFO   (JMModel.java:556) - -> RETR egen_261117_184337_5.xml
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+17 Nov 2026 18:44:05 INFO   (JMModel.java:566) - <- 226 Transfer complete
+17 Nov 2026 18:44:05 INFO   (JMModel.java:418) - File: egen_261117_184337_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+17 Nov 2026 18:44:05 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:43:37"}
+17 Nov 2026 18:44:05 INFO   (AuthService.java:67) - Login to http://192.168.10.127/api/v1/authentication/authenticate as Sultana
+17 Nov 2026 18:44:05 INFO   (AuthService.java:82) - New token, valid until 2026-11-18 10:44:05
+17 Nov 2026 18:44:05 ERROR  (ResultService.java:37) - Not accepted (403) : {"data":null,"message":"you do not have proper access in post_/api/v1/lis/analyzer-test/result","apiResponseCode":"FORBIDDEN","status":false}, result not sent, a new token is requested next time
+17 Nov 2026 18:44:25 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+17 Nov 2026 18:44:25 ERROR  (JMModel.java:147) - Exception :java.net.SocketException: Connection reset by peer
+17 Nov 2026 18:44:45 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+17 Nov 2026 18:44:45 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+17 Nov 2026 18:44:49 INFO   (JMModel.java:253) - Disconnect requested by user, finishing current work
+17 Nov 2026 18:44:49 INFO   (JMModel.java:541) - FTP session closed
+17 Nov 2026 18:44:49 INFO   (JModem.java:872) - Broker disconnected
+17 Nov 2026 18:44:49 INFO   (JModem.java:874) - Application closed by user

@@ -1,0 +1,1182 @@
+19 Nov 2026 12:20:59 INFO   (AuthService.java:67) - Login to http://127.0.0.1:9090/api/v1/authentication/authenticate as Sultana
+19 Nov 2026 12:20:59 INFO   (AuthService.java:82) - New token, valid until 2026-11-20 04:20:59
+19 Nov 2026 12:20:59 INFO   (JMModel.java:274) - 40 file name(s) loaded from processed_files.txt
+19 Nov 2026 12:20:59 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+19 Nov 2026 12:20:59 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+19 Nov 2026 12:21:19 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+19 Nov 2026 12:21:19 ERROR  (JMModel.java:147) - Exception :java.net.ConnectException: Connection refused: getsockopt
+19 Nov 2026 12:21:39 INFO   (JMModel.java:140) - Broker is connecting to BCI Connect 127.0.0.1:21
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 220 Service ready for new user
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> USER lis
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 331 User name okay, need password
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> PASS ******
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 230 User logged in, proceed
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> CWD /upload
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 250 Requested file action okay, completed
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> TYPE I
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:39 INFO   (JMModel.java:322) - Logged in to BCI Connect, data port 10100 (active mode)
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> NLST /upload
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Ascii mode
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:39 INFO   (JMModel.java:345) - NLST : 144 file(s) in /upload, 144 new
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> RETR egen_261115_160342_0.xml
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:39 INFO   (JMModel.java:418) - File: egen_261115_160342_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:39 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-15 16:03:42"}
+19 Nov 2026 12:21:39 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> RETR egen_261115_160342_1.xml
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:39 INFO   (JMModel.java:418) - File: egen_261115_160342_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:39 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-15 16:03:42"}
+19 Nov 2026 12:21:39 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> RETR egen_261115_160342_2.xml
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:39 INFO   (JMModel.java:418) - File: egen_261115_160342_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:39 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-15 16:03:42"}
+19 Nov 2026 12:21:39 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:39 INFO   (JMModel.java:556) - -> RETR egen_261115_160342_3.xml
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:39 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:39 INFO   (JMModel.java:418) - File: egen_261115_160342_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:39 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 16:03:42"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_160342_4.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_160342_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 16:03:42"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_160342_5.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_160342_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 16:03:42"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_0.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_1.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_10.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_11.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_12.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_12.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_13.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_13.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_14.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_14.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_15.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_15.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_16.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_16.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_17.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_17.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_18.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_18.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_19.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_19.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_2.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_20.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_20.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_21.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_21.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_22.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_22.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_23.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_23.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_3.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_4.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_5.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_6.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_7.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_8.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170500_9.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170500_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:00"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_0.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_1.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_10.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_11.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_12.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_12.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_13.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_13.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_14.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_14.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_15.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_15.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_16.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_16.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_17.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_17.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_2.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_3.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_4.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_5.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_6.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_7.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_8.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261115_170501_9.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261115_170501_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-15 17:05:01"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_0.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_1.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_10.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_11.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_12.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_12.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_13.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_13.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_14.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_14.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_15.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_15.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_16.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_16.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_17.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_17.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_18.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_18.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_19.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_19.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_2.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_20.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_20.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_21.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_21.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_22.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_22.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_23.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_23.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_3.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_4.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_5.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_6.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_7.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_8.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_114349_9.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_114349_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 11:43:49"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_123622_0.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_123622_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-16 12:36:22"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_123622_1.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_123622_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-16 12:36:22"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_123622_2.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_123622_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-16 12:36:22"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_123622_3.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_123622_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 12:36:22"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_123622_4.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_123622_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 12:36:22"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_123622_5.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_123622_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 12:36:22"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164710_0.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164710_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-16 16:47:10"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164710_1.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164710_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-16 16:47:10"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164710_10.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164710_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 16:47:10"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164710_11.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164710_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 16:47:10"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164710_2.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164710_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-16 16:47:10"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164710_3.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164710_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 16:47:10"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164710_4.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164710_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 16:47:10"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164710_5.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164710_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 16:47:10"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164710_6.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164710_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-16 16:47:10"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164710_7.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164710_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-16 16:47:10"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164710_8.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164710_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-16 16:47:10"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164710_9.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164710_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 16:47:10"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164734_0.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164734_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-16 16:47:34"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164734_1.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164734_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-16 16:47:34"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:40 INFO   (JMModel.java:556) - -> RETR egen_261116_164734_2.xml
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:40 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:40 INFO   (JMModel.java:418) - File: egen_261116_164734_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:40 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-16 16:47:34"}
+19 Nov 2026 12:21:40 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261116_164734_3.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261116_164734_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 16:47:34"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261116_164734_4.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261116_164734_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 16:47:34"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261116_164734_5.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261116_164734_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-16 16:47:34"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_0.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181952_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_1.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181952_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_10.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181952_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_11.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181952_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_2.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181952_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_3.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181952_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_4.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181952_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_5.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181952_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_6.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181952_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_7.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181952_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_8.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181952_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181952_9.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181952_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:52"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_0.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181953_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_1.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181953_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_10.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181953_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_11.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181953_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_2.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181953_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_3.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181953_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_4.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181953_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_5.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181953_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_6.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181953_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_7.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181953_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_8.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181953_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_181953_9.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_181953_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:19:53"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_0.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_183101_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_1.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_183101_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_10.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_183101_10.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_11.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_183101_11.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_2.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_183101_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_3.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_183101_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_4.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_183101_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_5.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_183101_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_6.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_183101_6.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_7.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_183101_7.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_8.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_183101_8.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_183101_9.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_183101_9.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:31:01"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_184336_0.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_184336_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:43:36"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_184336_1.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_184336_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:43:36"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_184336_2.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_184336_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:43:36"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_184336_3.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_184336_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:43:36"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_184336_4.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_184336_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:43:36"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_184336_5.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_184336_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:43:36"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_184337_0.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_184337_0.xml, Sample: 2611150992, Test: AHBS, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150992","analyzerAttributeUid":"AHBS","analyzerAttributeName":"AHBS","analyzerAttributeResult":"125.40","analyzerAttributeResultUnit":"mIU/mL","analyzerAttributeResultAt":"2026-11-17 18:43:37"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_184337_1.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_184337_1.xml, Sample: 2611150995, Test: AMH, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150995","analyzerAttributeUid":"AMH","analyzerAttributeName":"AMH","analyzerAttributeResult":"2.84","analyzerAttributeResultUnit":"ng/mL","analyzerAttributeResultAt":"2026-11-17 18:43:37"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_184337_2.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_184337_2.xml, Sample: 2611150956, Test: AFP, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"AFP","analyzerAttributeName":"AFP","analyzerAttributeResult":"3.25","analyzerAttributeResultUnit":"IU/mL","analyzerAttributeResultAt":"2026-11-17 18:43:37"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_184337_3.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_184337_3.xml, Sample: 2611150956, Test: 125, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"125","analyzerAttributeName":"125","analyzerAttributeResult":"18.60","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:43:37"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_184337_4.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_184337_4.xml, Sample: 2611150956, Test: 199, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"199","analyzerAttributeName":"199","analyzerAttributeResult":"12.75","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:43:37"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> PORT 127,0,0,1,39,116
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 200 Command okay
+19 Nov 2026 12:21:41 INFO   (JMModel.java:556) - -> RETR egen_261117_184337_5.xml
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 150 Opening data connection - transfer mode: Binary mode
+19 Nov 2026 12:21:41 INFO   (JMModel.java:566) - <- 226 Transfer complete
+19 Nov 2026 12:21:41 INFO   (JMModel.java:418) - File: egen_261117_184337_5.xml, Sample: 2611150956, Test: 153, Type: PATIENT
+19 Nov 2026 12:21:41 INFO   (ResultService.java:27) - Result request : {"analyzerUid":"VIDAS_KUBE_F1M1","barcodeUid":"2611150956","analyzerAttributeUid":"153","analyzerAttributeName":"153","analyzerAttributeResult":"21.30","analyzerAttributeResultUnit":"U/mL","analyzerAttributeResultAt":"2026-11-17 18:43:37"}
+19 Nov 2026 12:21:41 INFO   (ResultService.java:41) - Result response : {"data":null,"message":"Saved successfully!","httpStatusCode":"201","status":true}
+19 Nov 2026 12:21:59 INFO   (JMModel.java:253) - Disconnect requested by user, finishing current work
+19 Nov 2026 12:21:59 INFO   (JMModel.java:556) - -> QUIT
+19 Nov 2026 12:21:59 INFO   (JMModel.java:531) - QUIT not answered : Connection reset by peer
+19 Nov 2026 12:21:59 INFO   (JMModel.java:541) - FTP session closed
+19 Nov 2026 12:21:59 INFO   (JModem.java:872) - Broker disconnected
+19 Nov 2026 12:21:59 INFO   (JModem.java:874) - Application closed by user

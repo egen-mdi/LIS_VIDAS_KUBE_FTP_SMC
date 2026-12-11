@@ -1,0 +1,640 @@
+25 Oct 2026 14:26:56 INFO   (JMModel.java:124) - Broker is waiting for the analyzer on port 10100
+25 Oct 2026 14:27:13 INFO   (JMModel.java:127) - Broker connected with Analyger on port: 127.0.0.1:50298
+25 Oct 2026 14:27:18 INFO   (JMModel.java:148) - fullRawData :H|\^&|||XN-550^00-01^11001^^^^12345678||||||||E1394-97
+25 Oct 2026 14:27:18 INFO   (JMModel.java:148) - fullRawData :P|1
+25 Oct 2026 14:27:18 INFO   (JMModel.java:148) - fullRawData :O|1||^^            3000000001^B|^^^^WBC\^^^^RBC\^^^^HGB\^^^^HCT\^^^^MCV\^^^^MCH\^^^^MCHC\^^^^PLT\^^^^NEUT%\^^^^LYMPH%\^^^^MONO%\^^^^EO%\^^^^BASO%\^^^^NEUT#\^^^^LYMPH#\^^^^MONO#\^^^^EO#\^^^^BASO#\^^^^RDW-SD\^^^^RDW-CV\^^^^PDW\^^^^MPV\^^^^P-LCR\^^^^PCT|||||||N||||||||||||||F
+25 Oct 2026 14:27:18 INFO   (JMModel.java:153) - sampleNo :3000000001
+25 Oct 2026 14:27:18 INFO   (JMModel.java:148) - fullRawData :R|1|^^^^WBC^1^^^W|5.80|10*3/uL||N||||||20261025142718
+25 Oct 2026 14:27:18 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :WBC, Test Result :5.80 10*3/uL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:18 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"WBC","analyzerAttributeName":"WBC","analyzerAttributeResult":"5.80","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|2|^^^^RBC^1|3.84|10*6/uL||L||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :RBC, Test Result :3.84 10*6/uL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"RBC","analyzerAttributeName":"RBC","analyzerAttributeResult":"3.84","analyzerAttributeResultUnit":"10*6/uL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|3|^^^^HGB^1|12.7|g/dL||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :HGB, Test Result :12.7 g/dL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"HGB","analyzerAttributeName":"HGB","analyzerAttributeResult":"12.7","analyzerAttributeResultUnit":"g/dL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|4|^^^^HCT^1|38.9|%||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :HCT, Test Result :38.9 %, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"HCT","analyzerAttributeName":"HCT","analyzerAttributeResult":"38.9","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|5|^^^^MCV^1|83.1|fL||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :MCV, Test Result :83.1 fL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MCV","analyzerAttributeName":"MCV","analyzerAttributeResult":"83.1","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|6|^^^^MCH^1|33.5|pg||H||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :MCH, Test Result :33.5 pg, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MCH","analyzerAttributeName":"MCH","analyzerAttributeResult":"33.5","analyzerAttributeResultUnit":"pg","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|7|^^^^MCHC^1|36.3|g/dL||H||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :MCHC, Test Result :36.3 g/dL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MCHC","analyzerAttributeName":"MCHC","analyzerAttributeResult":"36.3","analyzerAttributeResultUnit":"g/dL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|8|^^^^PLT^1|133|10*3/uL||L||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :PLT, Test Result :133 10*3/uL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"PLT","analyzerAttributeName":"PLT","analyzerAttributeResult":"133","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|9|^^^^RDW-SD^1|45.7|fL||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :RDW-SD, Test Result :45.7 fL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"RDW-SD","analyzerAttributeName":"RDW-SD","analyzerAttributeResult":"45.7","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|10|^^^^RDW-CV^1|13.9|%||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :RDW-CV, Test Result :13.9 %, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"RDW-CV","analyzerAttributeName":"RDW-CV","analyzerAttributeResult":"13.9","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|11|^^^^PDW^1|11.9|fL||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :PDW, Test Result :11.9 fL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"PDW","analyzerAttributeName":"PDW","analyzerAttributeResult":"11.9","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|12|^^^^MPV^1|12.4|fL||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :MPV, Test Result :12.4 fL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MPV","analyzerAttributeName":"MPV","analyzerAttributeResult":"12.4","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|13|^^^^P-LCR^1|22.4|%||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :P-LCR, Test Result :22.4 %, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"P-LCR","analyzerAttributeName":"P-LCR","analyzerAttributeResult":"22.4","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|14|^^^^PCT^1|0.18|%||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :PCT, Test Result :0.18 %, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"PCT","analyzerAttributeName":"PCT","analyzerAttributeResult":"0.18","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|15|^^^^NEUT#^1|6.34|10*3/uL||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :NEUT#, Test Result :6.34 10*3/uL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"NEUT#","analyzerAttributeName":"NEUT#","analyzerAttributeResult":"6.34","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:27:19 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|16|^^^^LYMPH#^1|1.14|10*3/uL||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :LYMPH#, Test Result :1.14 10*3/uL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"LYMPH#","analyzerAttributeName":"LYMPH#","analyzerAttributeResult":"1.14","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:27:19 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|17|^^^^MONO#^1|0.40|10*3/uL||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :MONO#, Test Result :0.40 10*3/uL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MONO#","analyzerAttributeName":"MONO#","analyzerAttributeResult":"0.40","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:27:19 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|18|^^^^EO#^1|0.55|10*3/uL||H||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :EO#, Test Result :0.55 10*3/uL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"EO#","analyzerAttributeName":"EO#","analyzerAttributeResult":"0.55","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:27:19 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|19|^^^^BASO#^1|0.06|10*3/uL||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :BASO#, Test Result :0.06 10*3/uL, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"BASO#","analyzerAttributeName":"BASO#","analyzerAttributeResult":"0.06","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:27:19 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|20|^^^^NEUT%^1|51.0|%||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :NEUT%, Test Result :51.0 %, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"NEUT%","analyzerAttributeName":"NEUT%","analyzerAttributeResult":"51.0","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:27:19 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|21|^^^^LYMPH%^1|44.0|%||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :LYMPH%, Test Result :44.0 %, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"LYMPH%","analyzerAttributeName":"LYMPH%","analyzerAttributeResult":"44.0","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:27:19 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|22|^^^^MONO%^1|6.8|%||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :MONO%, Test Result :6.8 %, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MONO%","analyzerAttributeName":"MONO%","analyzerAttributeResult":"6.8","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:27:19 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|23|^^^^EO%^1|5.1|%||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :EO%, Test Result :5.1 %, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"EO%","analyzerAttributeName":"EO%","analyzerAttributeResult":"5.1","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:27:19 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|24|^^^^BASO%^1|0.4|%||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :BASO%, Test Result :0.4 %, Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"BASO%","analyzerAttributeName":"BASO%","analyzerAttributeResult":"0.4","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:27:19 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|25|^^^^PLT_Abn_Distribution||||A||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :PLT_Abn_Distribution, Test Result : , Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"PLT_Abn_Distribution","analyzerAttributeName":"PLT_Abn_Distribution","analyzerAttributeResult":"","analyzerAttributeResultUnit":"","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:27:19 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|26|^^^^Abn_Lympho/Blasts?|100|||A||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :Abn_Lympho/Blasts?, Test Result :100 , Process Time :Sun Oct 25 14:27:18 BDT 2026
+25 Oct 2026 14:27:19 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"Abn_Lympho/Blasts?","analyzerAttributeName":"Abn_Lympho/Blasts?","analyzerAttributeResult":"100","analyzerAttributeResultUnit":"","analyzerAttributeResultAt":"2026-10-25 14:27:18"}
+25 Oct 2026 14:27:19 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:27:19 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|27|^^^^ACTION_MESSAGE_Delta||||A
+25 Oct 2026 14:27:19 ERROR  (JMModel.java:175) - Exception :java.lang.ArrayIndexOutOfBoundsException: Index 12 out of bounds for length 7
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :R|28|^^^^SCAT_DIFF|PNG&R&20261025&R&2026_10_25_14_27_3000000001_DIFF.PNG|||N||||||20261025142718
+25 Oct 2026 14:27:19 INFO   (JMModel.java:148) - fullRawData :L|1|N
+25 Oct 2026 14:45:33 INFO   (JMModel.java:124) - Broker is waiting for the analyzer on port 10100
+25 Oct 2026 14:45:38 INFO   (JMModel.java:197) - Connection closed by user
+25 Oct 2026 14:45:38 ERROR  (JMModel.java:179) - Exception :java.net.SocketException: Socket closed
+25 Oct 2026 14:48:31 INFO   (JMModel.java:124) - Broker is waiting for the analyzer on port 10100
+25 Oct 2026 14:48:34 INFO   (JMModel.java:201) - Connection closed by user
+25 Oct 2026 14:48:34 INFO   (JMModel.java:180) - Server socket closed by user
+25 Oct 2026 14:48:36 INFO   (JMModel.java:124) - Broker is waiting for the analyzer on port 10100
+25 Oct 2026 14:48:54 INFO   (JMModel.java:127) - Broker connected with Analyger on port: 127.0.0.1:63035
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :H|\^&|||XN-550^00-01^11001^^^^12345678||||||||E1394-97
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :P|1
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :O|1||^^            3000000001^B|^^^^WBC\^^^^RBC\^^^^HGB\^^^^HCT\^^^^MCV\^^^^MCH\^^^^MCHC\^^^^PLT\^^^^NEUT%\^^^^LYMPH%\^^^^MONO%\^^^^EO%\^^^^BASO%\^^^^NEUT#\^^^^LYMPH#\^^^^MONO#\^^^^EO#\^^^^BASO#\^^^^RDW-SD\^^^^RDW-CV\^^^^PDW\^^^^MPV\^^^^P-LCR\^^^^PCT|||||||N||||||||||||||F
+25 Oct 2026 14:49:01 INFO   (JMModel.java:153) - sampleNo :3000000001
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|1|^^^^WBC^1^^^W|3.77|10*3/uL||L||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :WBC, Test Result :3.77 10*3/uL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"WBC","analyzerAttributeName":"WBC","analyzerAttributeResult":"3.77","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|2|^^^^RBC^1|4.21|10*6/uL||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :RBC, Test Result :4.21 10*6/uL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"RBC","analyzerAttributeName":"RBC","analyzerAttributeResult":"4.21","analyzerAttributeResultUnit":"10*6/uL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|3|^^^^HGB^1|14.7|g/dL||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :HGB, Test Result :14.7 g/dL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"HGB","analyzerAttributeName":"HGB","analyzerAttributeResult":"14.7","analyzerAttributeResultUnit":"g/dL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|4|^^^^HCT^1|35.7|%||L||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :HCT, Test Result :35.7 %, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"HCT","analyzerAttributeName":"HCT","analyzerAttributeResult":"35.7","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|5|^^^^MCV^1|80.0|fL||L||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :MCV, Test Result :80.0 fL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MCV","analyzerAttributeName":"MCV","analyzerAttributeResult":"80.0","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|6|^^^^MCH^1|30.1|pg||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :MCH, Test Result :30.1 pg, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MCH","analyzerAttributeName":"MCH","analyzerAttributeResult":"30.1","analyzerAttributeResultUnit":"pg","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|7|^^^^MCHC^1|35.9|g/dL||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :MCHC, Test Result :35.9 g/dL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MCHC","analyzerAttributeName":"MCHC","analyzerAttributeResult":"35.9","analyzerAttributeResultUnit":"g/dL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|8|^^^^PLT^1|295|10*3/uL||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :PLT, Test Result :295 10*3/uL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"PLT","analyzerAttributeName":"PLT","analyzerAttributeResult":"295","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|9|^^^^RDW-SD^1|38.6|fL||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :RDW-SD, Test Result :38.6 fL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"RDW-SD","analyzerAttributeName":"RDW-SD","analyzerAttributeResult":"38.6","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|10|^^^^RDW-CV^1|11.3|%||L||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :RDW-CV, Test Result :11.3 %, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"RDW-CV","analyzerAttributeName":"RDW-CV","analyzerAttributeResult":"11.3","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|11|^^^^PDW^1|14.7|fL||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :PDW, Test Result :14.7 fL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"PDW","analyzerAttributeName":"PDW","analyzerAttributeResult":"14.7","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|12|^^^^MPV^1|10.5|fL||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :MPV, Test Result :10.5 fL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MPV","analyzerAttributeName":"MPV","analyzerAttributeResult":"10.5","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|13|^^^^P-LCR^1|41.3|%||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :P-LCR, Test Result :41.3 %, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"P-LCR","analyzerAttributeName":"P-LCR","analyzerAttributeResult":"41.3","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|14|^^^^PCT^1|0.21|%||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :PCT, Test Result :0.21 %, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"PCT","analyzerAttributeName":"PCT","analyzerAttributeResult":"0.21","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|15|^^^^NEUT#^1|7.73|10*3/uL||H||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :NEUT#, Test Result :7.73 10*3/uL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"NEUT#","analyzerAttributeName":"NEUT#","analyzerAttributeResult":"7.73","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:49:01 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|16|^^^^LYMPH#^1|0.95|10*3/uL||L||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :LYMPH#, Test Result :0.95 10*3/uL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"LYMPH#","analyzerAttributeName":"LYMPH#","analyzerAttributeResult":"0.95","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:49:01 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|17|^^^^MONO#^1|0.16|10*3/uL||L||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :MONO#, Test Result :0.16 10*3/uL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MONO#","analyzerAttributeName":"MONO#","analyzerAttributeResult":"0.16","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:49:01 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|18|^^^^EO#^1|0.40|10*3/uL||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :EO#, Test Result :0.40 10*3/uL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"EO#","analyzerAttributeName":"EO#","analyzerAttributeResult":"0.40","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:49:01 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|19|^^^^BASO#^1|0.04|10*3/uL||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :BASO#, Test Result :0.04 10*3/uL, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"BASO#","analyzerAttributeName":"BASO#","analyzerAttributeResult":"0.04","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:49:01 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|20|^^^^NEUT%^1|39.6|%||L||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :NEUT%, Test Result :39.6 %, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"NEUT%","analyzerAttributeName":"NEUT%","analyzerAttributeResult":"39.6","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:49:01 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|21|^^^^LYMPH%^1|34.5|%||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :LYMPH%, Test Result :34.5 %, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"LYMPH%","analyzerAttributeName":"LYMPH%","analyzerAttributeResult":"34.5","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:49:01 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|22|^^^^MONO%^1|10.2|%||H||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :MONO%, Test Result :10.2 %, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MONO%","analyzerAttributeName":"MONO%","analyzerAttributeResult":"10.2","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:49:01 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|23|^^^^EO%^1|4.9|%||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :EO%, Test Result :4.9 %, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"EO%","analyzerAttributeName":"EO%","analyzerAttributeResult":"4.9","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:49:01 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|24|^^^^BASO%^1|0.3|%||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :BASO%, Test Result :0.3 %, Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"BASO%","analyzerAttributeName":"BASO%","analyzerAttributeResult":"0.3","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:49:01 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|25|^^^^PLT_Abn_Distribution||||A||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :PLT_Abn_Distribution, Test Result : , Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"PLT_Abn_Distribution","analyzerAttributeName":"PLT_Abn_Distribution","analyzerAttributeResult":"","analyzerAttributeResultUnit":"","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:49:01 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|26|^^^^Abn_Lympho/Blasts?|100|||A||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:163) - Sample No :3000000001, Test Name :Abn_Lympho/Blasts?, Test Result :100 , Process Time :Sun Oct 25 14:49:01 BDT 2026
+25 Oct 2026 14:49:01 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"Abn_Lympho/Blasts?","analyzerAttributeName":"Abn_Lympho/Blasts?","analyzerAttributeResult":"100","analyzerAttributeResultUnit":"","analyzerAttributeResultAt":"2026-10-25 14:49:01"}
+25 Oct 2026 14:49:01 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:49:01 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|27|^^^^ACTION_MESSAGE_Delta||||A
+25 Oct 2026 14:49:01 ERROR  (JMModel.java:175) - Exception :java.lang.ArrayIndexOutOfBoundsException: Index 12 out of bounds for length 7
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :R|28|^^^^SCAT_DIFF|PNG&R&20261025&R&2026_10_25_14_49_3000000001_DIFF.PNG|||N||||||20261025144901
+25 Oct 2026 14:49:01 INFO   (JMModel.java:148) - fullRawData :L|1|N
+25 Oct 2026 14:49:05 INFO   (JMModel.java:124) - Broker is waiting for the analyzer on port 10100
+25 Oct 2026 14:52:51 INFO   (JMModel.java:124) - Broker is waiting for the analyzer on port 10100
+25 Oct 2026 14:53:08 INFO   (JMModel.java:127) - Broker connected with Analyger on port: 127.0.0.1:53972
+25 Oct 2026 14:53:11 INFO   (JMModel.java:141) - Analyzer closed the connection
+25 Oct 2026 14:53:11 INFO   (JMModel.java:124) - Broker is waiting for the analyzer on port 10100
+25 Oct 2026 14:53:15 INFO   (JMModel.java:127) - Broker connected with Analyger on port: 127.0.0.1:53973
+25 Oct 2026 14:53:22 INFO   (JMModel.java:153) - fullRawData :H|\^&|||XN-550^00-01^11001^^^^12345678||||||||E1394-97
+25 Oct 2026 14:53:22 INFO   (JMModel.java:153) - fullRawData :P|1
+25 Oct 2026 14:53:22 INFO   (JMModel.java:153) - fullRawData :O|1||^^            3000000001^B|^^^^WBC\^^^^RBC\^^^^HGB\^^^^HCT\^^^^MCV\^^^^MCH\^^^^MCHC\^^^^PLT\^^^^NEUT%\^^^^LYMPH%\^^^^MONO%\^^^^EO%\^^^^BASO%\^^^^NEUT#\^^^^LYMPH#\^^^^MONO#\^^^^EO#\^^^^BASO#\^^^^RDW-SD\^^^^RDW-CV\^^^^PDW\^^^^MPV\^^^^P-LCR\^^^^PCT|||||||N||||||||||||||F
+25 Oct 2026 14:53:22 INFO   (JMModel.java:158) - sampleNo :3000000001
+25 Oct 2026 14:53:22 INFO   (JMModel.java:153) - fullRawData :R|1|^^^^WBC^1^^^W|5.92|10*3/uL||N||||||20261025145322
+25 Oct 2026 14:53:22 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :WBC, Test Result :5.92 10*3/uL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:22 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"WBC","analyzerAttributeName":"WBC","analyzerAttributeResult":"5.92","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|2|^^^^RBC^1|4.57|10*6/uL||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :RBC, Test Result :4.57 10*6/uL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"RBC","analyzerAttributeName":"RBC","analyzerAttributeResult":"4.57","analyzerAttributeResultUnit":"10*6/uL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|3|^^^^HGB^1|13.3|g/dL||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :HGB, Test Result :13.3 g/dL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"HGB","analyzerAttributeName":"HGB","analyzerAttributeResult":"13.3","analyzerAttributeResultUnit":"g/dL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|4|^^^^HCT^1|42.5|%||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :HCT, Test Result :42.5 %, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"HCT","analyzerAttributeName":"HCT","analyzerAttributeResult":"42.5","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|5|^^^^MCV^1|79.7|fL||L||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :MCV, Test Result :79.7 fL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MCV","analyzerAttributeName":"MCV","analyzerAttributeResult":"79.7","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|6|^^^^MCH^1|27.1|pg||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :MCH, Test Result :27.1 pg, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MCH","analyzerAttributeName":"MCH","analyzerAttributeResult":"27.1","analyzerAttributeResultUnit":"pg","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|7|^^^^MCHC^1|34.5|g/dL||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :MCHC, Test Result :34.5 g/dL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MCHC","analyzerAttributeName":"MCHC","analyzerAttributeResult":"34.5","analyzerAttributeResultUnit":"g/dL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|8|^^^^PLT^1|192|10*3/uL||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :PLT, Test Result :192 10*3/uL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"PLT","analyzerAttributeName":"PLT","analyzerAttributeResult":"192","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|9|^^^^RDW-SD^1|40.0|fL||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :RDW-SD, Test Result :40.0 fL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"RDW-SD","analyzerAttributeName":"RDW-SD","analyzerAttributeResult":"40.0","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|10|^^^^RDW-CV^1|13.8|%||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :RDW-CV, Test Result :13.8 %, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"RDW-CV","analyzerAttributeName":"RDW-CV","analyzerAttributeResult":"13.8","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|11|^^^^PDW^1|17.6|fL||H||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :PDW, Test Result :17.6 fL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"PDW","analyzerAttributeName":"PDW","analyzerAttributeResult":"17.6","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|12|^^^^MPV^1|10.9|fL||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :MPV, Test Result :10.9 fL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MPV","analyzerAttributeName":"MPV","analyzerAttributeResult":"10.9","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|13|^^^^P-LCR^1|16.1|%||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :P-LCR, Test Result :16.1 %, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"P-LCR","analyzerAttributeName":"P-LCR","analyzerAttributeResult":"16.1","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|14|^^^^PCT^1|0.24|%||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :PCT, Test Result :0.24 %, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"PCT","analyzerAttributeName":"PCT","analyzerAttributeResult":"0.24","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|15|^^^^NEUT#^1|6.70|10*3/uL||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :NEUT#, Test Result :6.70 10*3/uL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"NEUT#","analyzerAttributeName":"NEUT#","analyzerAttributeResult":"6.70","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:23 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|16|^^^^LYMPH#^1|2.35|10*3/uL||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :LYMPH#, Test Result :2.35 10*3/uL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"LYMPH#","analyzerAttributeName":"LYMPH#","analyzerAttributeResult":"2.35","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:23 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|17|^^^^MONO#^1|0.34|10*3/uL||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :MONO#, Test Result :0.34 10*3/uL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MONO#","analyzerAttributeName":"MONO#","analyzerAttributeResult":"0.34","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:23 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|18|^^^^EO#^1|0.50|10*3/uL||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :EO#, Test Result :0.50 10*3/uL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"EO#","analyzerAttributeName":"EO#","analyzerAttributeResult":"0.50","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:23 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|19|^^^^BASO#^1|0.09|10*3/uL||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :BASO#, Test Result :0.09 10*3/uL, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"BASO#","analyzerAttributeName":"BASO#","analyzerAttributeResult":"0.09","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:23 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|20|^^^^NEUT%^1|54.6|%||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :NEUT%, Test Result :54.6 %, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"NEUT%","analyzerAttributeName":"NEUT%","analyzerAttributeResult":"54.6","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:23 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|21|^^^^LYMPH%^1|38.5|%||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :LYMPH%, Test Result :38.5 %, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"LYMPH%","analyzerAttributeName":"LYMPH%","analyzerAttributeResult":"38.5","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:23 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|22|^^^^MONO%^1|5.5|%||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :MONO%, Test Result :5.5 %, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"MONO%","analyzerAttributeName":"MONO%","analyzerAttributeResult":"5.5","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:23 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|23|^^^^EO%^1|1.0|%||L||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :EO%, Test Result :1.0 %, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"EO%","analyzerAttributeName":"EO%","analyzerAttributeResult":"1.0","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:23 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|24|^^^^BASO%^1|0.6|%||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :BASO%, Test Result :0.6 %, Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"BASO%","analyzerAttributeName":"BASO%","analyzerAttributeResult":"0.6","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:23 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|25|^^^^PLT_Abn_Distribution||||A||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :PLT_Abn_Distribution, Test Result : , Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"PLT_Abn_Distribution","analyzerAttributeName":"PLT_Abn_Distribution","analyzerAttributeResult":"","analyzerAttributeResultUnit":"","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:23 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|26|^^^^Abn_Lympho/Blasts?|100|||A||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:168) - Sample No :3000000001, Test Name :Abn_Lympho/Blasts?, Test Result :100 , Process Time :Sun Oct 25 14:53:22 BDT 2026
+25 Oct 2026 14:53:23 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000001","analyzerAttributeUid":"Abn_Lympho/Blasts?","analyzerAttributeName":"Abn_Lympho/Blasts?","analyzerAttributeResult":"100","analyzerAttributeResultUnit":"","analyzerAttributeResultAt":"2026-10-25 14:53:22"}
+25 Oct 2026 14:53:23 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:23 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|27|^^^^ACTION_MESSAGE_Delta||||A
+25 Oct 2026 14:53:23 ERROR  (JMModel.java:180) - Exception :java.lang.ArrayIndexOutOfBoundsException: Index 12 out of bounds for length 7
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :R|28|^^^^SCAT_DIFF|PNG&R&20261025&R&2026_10_25_14_53_3000000001_DIFF.PNG|||N||||||20261025145322
+25 Oct 2026 14:53:23 INFO   (JMModel.java:153) - fullRawData :L|1|N
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :H|\^&|||XN-550^00-01^11001^^^^12345678||||||||E1394-97
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :P|1
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :O|1||^^            3000000002^B|^^^^WBC\^^^^RBC\^^^^HGB\^^^^HCT\^^^^MCV\^^^^MCH\^^^^MCHC\^^^^PLT\^^^^NEUT%\^^^^LYMPH%\^^^^MONO%\^^^^EO%\^^^^BASO%\^^^^NEUT#\^^^^LYMPH#\^^^^MONO#\^^^^EO#\^^^^BASO#\^^^^RDW-SD\^^^^RDW-CV\^^^^PDW\^^^^MPV\^^^^P-LCR\^^^^PCT|||||||N||||||||||||||F
+25 Oct 2026 14:53:26 INFO   (JMModel.java:158) - sampleNo :3000000002
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|1|^^^^WBC^1^^^W|4.98|10*3/uL||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :WBC, Test Result :4.98 10*3/uL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"WBC","analyzerAttributeName":"WBC","analyzerAttributeResult":"4.98","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|2|^^^^RBC^1|3.92|10*6/uL||L||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :RBC, Test Result :3.92 10*6/uL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"RBC","analyzerAttributeName":"RBC","analyzerAttributeResult":"3.92","analyzerAttributeResultUnit":"10*6/uL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|3|^^^^HGB^1|15.9|g/dL||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :HGB, Test Result :15.9 g/dL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"HGB","analyzerAttributeName":"HGB","analyzerAttributeResult":"15.9","analyzerAttributeResultUnit":"g/dL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|4|^^^^HCT^1|48.2|%||H||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :HCT, Test Result :48.2 %, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"HCT","analyzerAttributeName":"HCT","analyzerAttributeResult":"48.2","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|5|^^^^MCV^1|89.8|fL||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :MCV, Test Result :89.8 fL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"MCV","analyzerAttributeName":"MCV","analyzerAttributeResult":"89.8","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|6|^^^^MCH^1|28.1|pg||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :MCH, Test Result :28.1 pg, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"MCH","analyzerAttributeName":"MCH","analyzerAttributeResult":"28.1","analyzerAttributeResultUnit":"pg","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|7|^^^^MCHC^1|33.1|g/dL||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :MCHC, Test Result :33.1 g/dL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"MCHC","analyzerAttributeName":"MCHC","analyzerAttributeResult":"33.1","analyzerAttributeResultUnit":"g/dL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|8|^^^^PLT^1|367|10*3/uL||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :PLT, Test Result :367 10*3/uL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"PLT","analyzerAttributeName":"PLT","analyzerAttributeResult":"367","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|9|^^^^RDW-SD^1|42.3|fL||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :RDW-SD, Test Result :42.3 fL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"RDW-SD","analyzerAttributeName":"RDW-SD","analyzerAttributeResult":"42.3","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|10|^^^^RDW-CV^1|13.7|%||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :RDW-CV, Test Result :13.7 %, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"RDW-CV","analyzerAttributeName":"RDW-CV","analyzerAttributeResult":"13.7","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|11|^^^^PDW^1|17.6|fL||H||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :PDW, Test Result :17.6 fL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"PDW","analyzerAttributeName":"PDW","analyzerAttributeResult":"17.6","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|12|^^^^MPV^1|9.1|fL||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :MPV, Test Result :9.1 fL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"MPV","analyzerAttributeName":"MPV","analyzerAttributeResult":"9.1","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|13|^^^^P-LCR^1|23.3|%||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :P-LCR, Test Result :23.3 %, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"P-LCR","analyzerAttributeName":"P-LCR","analyzerAttributeResult":"23.3","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|14|^^^^PCT^1|0.31|%||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :PCT, Test Result :0.31 %, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"PCT","analyzerAttributeName":"PCT","analyzerAttributeResult":"0.31","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|15|^^^^NEUT#^1|1.28|10*3/uL||L||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :NEUT#, Test Result :1.28 10*3/uL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"NEUT#","analyzerAttributeName":"NEUT#","analyzerAttributeResult":"1.28","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|16|^^^^LYMPH#^1|1.60|10*3/uL||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :LYMPH#, Test Result :1.60 10*3/uL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"LYMPH#","analyzerAttributeName":"LYMPH#","analyzerAttributeResult":"1.60","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|17|^^^^MONO#^1|0.20|10*3/uL||L||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :MONO#, Test Result :0.20 10*3/uL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"MONO#","analyzerAttributeName":"MONO#","analyzerAttributeResult":"0.20","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|18|^^^^EO#^1|0.54|10*3/uL||H||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :EO#, Test Result :0.54 10*3/uL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"EO#","analyzerAttributeName":"EO#","analyzerAttributeResult":"0.54","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|19|^^^^BASO#^1|0.07|10*3/uL||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :BASO#, Test Result :0.07 10*3/uL, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"BASO#","analyzerAttributeName":"BASO#","analyzerAttributeResult":"0.07","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|20|^^^^NEUT%^1|62.6|%||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :NEUT%, Test Result :62.6 %, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"NEUT%","analyzerAttributeName":"NEUT%","analyzerAttributeResult":"62.6","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|21|^^^^LYMPH%^1|18.6|%||L||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :LYMPH%, Test Result :18.6 %, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"LYMPH%","analyzerAttributeName":"LYMPH%","analyzerAttributeResult":"18.6","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|22|^^^^MONO%^1|6.1|%||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :MONO%, Test Result :6.1 %, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"MONO%","analyzerAttributeName":"MONO%","analyzerAttributeResult":"6.1","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|23|^^^^EO%^1|3.2|%||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :EO%, Test Result :3.2 %, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"EO%","analyzerAttributeName":"EO%","analyzerAttributeResult":"3.2","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|24|^^^^BASO%^1|0.8|%||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :BASO%, Test Result :0.8 %, Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"BASO%","analyzerAttributeName":"BASO%","analyzerAttributeResult":"0.8","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|25|^^^^PLT_Abn_Distribution||||A||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :PLT_Abn_Distribution, Test Result : , Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"PLT_Abn_Distribution","analyzerAttributeName":"PLT_Abn_Distribution","analyzerAttributeResult":"","analyzerAttributeResultUnit":"","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:26 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|26|^^^^Abn_Lympho/Blasts?|100|||A||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:168) - Sample No :3000000002, Test Name :Abn_Lympho/Blasts?, Test Result :100 , Process Time :Sun Oct 25 14:53:26 BDT 2026
+25 Oct 2026 14:53:26 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000002","analyzerAttributeUid":"Abn_Lympho/Blasts?","analyzerAttributeName":"Abn_Lympho/Blasts?","analyzerAttributeResult":"100","analyzerAttributeResultUnit":"","analyzerAttributeResultAt":"2026-10-25 14:53:26"}
+25 Oct 2026 14:53:26 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:26 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|27|^^^^ACTION_MESSAGE_Delta||||A
+25 Oct 2026 14:53:26 ERROR  (JMModel.java:180) - Exception :java.lang.ArrayIndexOutOfBoundsException: Index 12 out of bounds for length 7
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :R|28|^^^^SCAT_DIFF|PNG&R&20261025&R&2026_10_25_14_53_3000000002_DIFF.PNG|||N||||||20261025145326
+25 Oct 2026 14:53:26 INFO   (JMModel.java:153) - fullRawData :L|1|N
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :H|\^&|||XN-550^00-01^11001^^^^12345678||||||||E1394-97
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :P|1
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :O|1||^^            3000000003^B|^^^^WBC\^^^^RBC\^^^^HGB\^^^^HCT\^^^^MCV\^^^^MCH\^^^^MCHC\^^^^PLT\^^^^NEUT%\^^^^LYMPH%\^^^^MONO%\^^^^EO%\^^^^BASO%\^^^^NEUT#\^^^^LYMPH#\^^^^MONO#\^^^^EO#\^^^^BASO#\^^^^RDW-SD\^^^^RDW-CV\^^^^PDW\^^^^MPV\^^^^P-LCR\^^^^PCT|||||||N||||||||||||||F
+25 Oct 2026 14:53:30 INFO   (JMModel.java:158) - sampleNo :3000000003
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|1|^^^^WBC^1^^^W|6.21|10*3/uL||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :WBC, Test Result :6.21 10*3/uL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"WBC","analyzerAttributeName":"WBC","analyzerAttributeResult":"6.21","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|2|^^^^RBC^1|3.83|10*6/uL||L||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :RBC, Test Result :3.83 10*6/uL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"RBC","analyzerAttributeName":"RBC","analyzerAttributeResult":"3.83","analyzerAttributeResultUnit":"10*6/uL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|3|^^^^HGB^1|15.7|g/dL||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :HGB, Test Result :15.7 g/dL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"HGB","analyzerAttributeName":"HGB","analyzerAttributeResult":"15.7","analyzerAttributeResultUnit":"g/dL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|4|^^^^HCT^1|47.7|%||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :HCT, Test Result :47.7 %, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"HCT","analyzerAttributeName":"HCT","analyzerAttributeResult":"47.7","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|5|^^^^MCV^1|86.5|fL||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :MCV, Test Result :86.5 fL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"MCV","analyzerAttributeName":"MCV","analyzerAttributeResult":"86.5","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|6|^^^^MCH^1|29.4|pg||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :MCH, Test Result :29.4 pg, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"MCH","analyzerAttributeName":"MCH","analyzerAttributeResult":"29.4","analyzerAttributeResultUnit":"pg","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|7|^^^^MCHC^1|36.1|g/dL||H||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :MCHC, Test Result :36.1 g/dL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"MCHC","analyzerAttributeName":"MCHC","analyzerAttributeResult":"36.1","analyzerAttributeResultUnit":"g/dL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|8|^^^^PLT^1|349|10*3/uL||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :PLT, Test Result :349 10*3/uL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"PLT","analyzerAttributeName":"PLT","analyzerAttributeResult":"349","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|9|^^^^RDW-SD^1|52.8|fL||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :RDW-SD, Test Result :52.8 fL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"RDW-SD","analyzerAttributeName":"RDW-SD","analyzerAttributeResult":"52.8","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|10|^^^^RDW-CV^1|14.2|%||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :RDW-CV, Test Result :14.2 %, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"RDW-CV","analyzerAttributeName":"RDW-CV","analyzerAttributeResult":"14.2","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|11|^^^^PDW^1|11.5|fL||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :PDW, Test Result :11.5 fL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"PDW","analyzerAttributeName":"PDW","analyzerAttributeResult":"11.5","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|12|^^^^MPV^1|10.8|fL||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :MPV, Test Result :10.8 fL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"MPV","analyzerAttributeName":"MPV","analyzerAttributeResult":"10.8","analyzerAttributeResultUnit":"fL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|13|^^^^P-LCR^1|43.4|%||H||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :P-LCR, Test Result :43.4 %, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"P-LCR","analyzerAttributeName":"P-LCR","analyzerAttributeResult":"43.4","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|14|^^^^PCT^1|0.32|%||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :PCT, Test Result :0.32 %, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"PCT","analyzerAttributeName":"PCT","analyzerAttributeResult":"0.32","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"201","message":"Result saved","data":null}
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|15|^^^^NEUT#^1|7.38|10*3/uL||H||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :NEUT#, Test Result :7.38 10*3/uL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"NEUT#","analyzerAttributeName":"NEUT#","analyzerAttributeResult":"7.38","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:30 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|16|^^^^LYMPH#^1|1.66|10*3/uL||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :LYMPH#, Test Result :1.66 10*3/uL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"LYMPH#","analyzerAttributeName":"LYMPH#","analyzerAttributeResult":"1.66","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:30 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|17|^^^^MONO#^1|0.29|10*3/uL||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :MONO#, Test Result :0.29 10*3/uL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"MONO#","analyzerAttributeName":"MONO#","analyzerAttributeResult":"0.29","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:30 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|18|^^^^EO#^1|0.00|10*3/uL||L||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :EO#, Test Result :0.00 10*3/uL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"EO#","analyzerAttributeName":"EO#","analyzerAttributeResult":"0.00","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:30 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|19|^^^^BASO#^1|0.07|10*3/uL||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :BASO#, Test Result :0.07 10*3/uL, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"BASO#","analyzerAttributeName":"BASO#","analyzerAttributeResult":"0.07","analyzerAttributeResultUnit":"10*3/uL","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:30 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|20|^^^^NEUT%^1|52.2|%||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :NEUT%, Test Result :52.2 %, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"NEUT%","analyzerAttributeName":"NEUT%","analyzerAttributeResult":"52.2","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:30 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|21|^^^^LYMPH%^1|47.4|%||H||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :LYMPH%, Test Result :47.4 %, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"LYMPH%","analyzerAttributeName":"LYMPH%","analyzerAttributeResult":"47.4","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:30 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|22|^^^^MONO%^1|6.6|%||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :MONO%, Test Result :6.6 %, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"MONO%","analyzerAttributeName":"MONO%","analyzerAttributeResult":"6.6","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:30 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|23|^^^^EO%^1|3.3|%||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :EO%, Test Result :3.3 %, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"EO%","analyzerAttributeName":"EO%","analyzerAttributeResult":"3.3","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:30 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|24|^^^^BASO%^1|0.9|%||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :BASO%, Test Result :0.9 %, Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"BASO%","analyzerAttributeName":"BASO%","analyzerAttributeResult":"0.9","analyzerAttributeResultUnit":"%","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:30 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|25|^^^^PLT_Abn_Distribution||||A||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :PLT_Abn_Distribution, Test Result : , Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"PLT_Abn_Distribution","analyzerAttributeName":"PLT_Abn_Distribution","analyzerAttributeResult":"","analyzerAttributeResultUnit":"","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:30 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|26|^^^^Abn_Lympho/Blasts?|100|||A||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:168) - Sample No :3000000003, Test Name :Abn_Lympho/Blasts?, Test Result :100 , Process Time :Sun Oct 25 14:53:30 BDT 2026
+25 Oct 2026 14:53:30 INFO   (ResultService.java:25) - Result request : {"analyzerUid":"SYSMEX_XN_L_550_L1M1","barcodeUid":"3000000003","analyzerAttributeUid":"Abn_Lympho/Blasts?","analyzerAttributeName":"Abn_Lympho/Blasts?","analyzerAttributeResult":"100","analyzerAttributeResultUnit":"","analyzerAttributeResultAt":"2026-10-25 14:53:30"}
+25 Oct 2026 14:53:30 INFO   (ResultService.java:27) - Result response : {"httpStatusCode":"404","message":"Not Found","data":null}
+25 Oct 2026 14:53:30 ERROR  (ResultService.java:35) - Result not saved : status 404, message : Not Found
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|27|^^^^ACTION_MESSAGE_Delta||||A
+25 Oct 2026 14:53:30 ERROR  (JMModel.java:180) - Exception :java.lang.ArrayIndexOutOfBoundsException: Index 12 out of bounds for length 7
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :R|28|^^^^SCAT_DIFF|PNG&R&20261025&R&2026_10_25_14_53_3000000003_DIFF.PNG|||N||||||20261025145330
+25 Oct 2026 14:53:30 INFO   (JMModel.java:153) - fullRawData :L|1|N
+25 Oct 2026 14:53:34 INFO   (JMModel.java:141) - Analyzer closed the connection
+25 Oct 2026 14:53:34 INFO   (JMModel.java:124) - Broker is waiting for the analyzer on port 10100
+25 Oct 2026 14:53:38 INFO   (JMModel.java:127) - Broker connected with Analyger on port: 127.0.0.1:53975
+25 Oct 2026 14:53:40 INFO   (JMModel.java:206) - Connection closed by user
+25 Oct 2026 14:53:40 INFO   (JMModel.java:229) - Read ended : connection closed by user
+25 Oct 2026 14:53:40 INFO   (JMModel.java:139) - Connection stopped by user, reading ended
+25 Oct 2026 14:53:40 INFO   (JMModel.java:124) - Broker is waiting for the analyzer on port 10100
+25 Oct 2026 14:53:40 INFO   (JMModel.java:185) - Server socket closed by user
+25 Oct 2026 14:53:42 INFO   (JMModel.java:124) - Broker is waiting for the analyzer on port 10100
+25 Oct 2026 14:53:46 INFO   (JMModel.java:185) - Server socket closed by user
+25 Oct 2026 14:53:46 INFO   (JMModel.java:206) - Connection closed by user
+25 Oct 2026 14:55:14 INFO   (JMModel.java:124) - Broker is waiting for the analyzer on port 10100
+25 Oct 2026 14:55:16 INFO   (JMModel.java:206) - Connection closed by user
+25 Oct 2026 14:55:16 INFO   (JMModel.java:185) - Server socket closed by user
